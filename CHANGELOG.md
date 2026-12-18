@@ -2,10 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Break Versioning](https://www.taoensso.com/break-versioning).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Break Versioning](https://www.taoensso.com/break-versioning).
 
 ## [Unreleased]
+
+Version bump to match Hanami 3.1. No functional changes.
 
 ### Added
 
@@ -19,13 +20,13 @@ and this project adheres to [Break Versioning](https://www.taoensso.com/break-ve
 
 ### Security
 
-[Unreleased]: https://github.com/hanami/assets/compare/v3.1.0.rc1...HEAD
+[Unreleased]: https://github.com/hanami/hanami-assets/compare/v3.0.0...main
 
 ## [3.1.0.rc1] - 2026-11-27
 
-No changes.
+Pre-release. No changes. See the [3.1.0.rc1 CHANGELOG](https://github.com/hanami/hanami-assets/blob/v3.1.0.rc1/CHANGELOG.md) for the notes as released.
 
-[3.1.0.rc1]: https://github.com/hanami/assets/compare/v3.0.0...v3.1.0.rc1
+[3.1.0.rc1]: https://github.com/hanami/hanami-assets/compare/v3.0.0...v3.1.0.rc1
 
 ## [3.0.0] - 2026-06-30
 
@@ -37,7 +38,7 @@ No changes.
 
 - Require Ruby 3.3 or newer.
 
-[3.0.0]: https://github.com/hanami/assets/compare/v2.3.0...v3.0.0
+[3.0.0]: https://github.com/hanami/hanami-assets/compare/v2.3.0...v3.0.0
 
 ## [3.0.0.rc1] - 2026-06-16
 
@@ -49,11 +50,11 @@ No changes.
 
 - Require Ruby 3.3 or newer.
 
-[3.0.0.rc1]: https://github.com/hanami/assets/compare/v2.3.0...v3.0.0.rc1
+[3.0.0.rc1]: https://github.com/hanami/hanami-assets/compare/v2.3.0...v3.0.0.rc1
 
 ## [2.3.0] - 2025-11-12
 
-[2.3.0]: https://github.com/hanami/assets/compare/v2.3.0.beta2...v2.3.0
+[2.3.0]: https://github.com/hanami/hanami-assets/compare/v2.3.0.beta2...v2.3.0
 
 ## [2.3.0.beta2] - 2025-10-17
 
@@ -61,23 +62,23 @@ No changes.
 
 - Drop support for Ruby 3.1.
 
-[2.3.0.beta2]: https://github.com/hanami/assets/compare/v2.3.0.beta1...v2.3.0.beta2
+[2.3.0.beta2]: https://github.com/hanami/hanami-assets/compare/v2.3.0.beta1...v2.3.0.beta2
 
 ## [2.3.0.beta1] - 2025-10-03
 
-[2.3.0.beta1]: https://github.com/hanami/assets/compare/v2.2.0...v2.3.0.beta1
+[2.3.0.beta1]: https://github.com/hanami/hanami-assets/compare/v2.2.0...v2.3.0.beta1
 
 ## [2.2.0] - 2024-11-05
 
-[2.2.0]: https://github.com/hanami/assets/compare/v2.2.0.rc1...v2.2.0
+[2.2.0]: https://github.com/hanami/hanami-assets/compare/v2.2.0.rc1...v2.2.0
 
 ## [2.2.0.rc1] - 2024-10-29
 
-[2.2.0.rc1]: https://github.com/hanami/assets/compare/v2.2.0.beta2...v2.2.0.rc1
+[2.2.0.rc1]: https://github.com/hanami/hanami-assets/compare/v2.2.0.beta2...v2.2.0.rc1
 
 ## [2.2.0.beta2] - 2024-09-25
 
-[2.2.0.beta2]: https://github.com/hanami/assets/compare/v2.2.0.beta1...v2.2.0.beta2
+[2.2.0.beta2]: https://github.com/hanami/hanami-assets/compare/v2.2.0.beta1...v2.2.0.beta2
 
 ## [2.2.0.beta1] - 2024-07-16
 
@@ -85,11 +86,11 @@ No changes.
 
 - Drop support for Ruby 3.0.
 
-[2.2.0.beta1]: https://github.com/hanami/assets/compare/v2.1.0...v2.2.0.beta1
+[2.2.0.beta1]: https://github.com/hanami/hanami-assets/compare/v2.1.0...v2.2.0.beta1
 
 ## [2.1.0] - 2024-02-27
 
-[2.1.0]: https://github.com/hanami/assets/compare/v2.1.0.rc3...v2.1.0
+[2.1.0]: https://github.com/hanami/hanami-assets/compare/v2.1.0.rc3...v2.1.0
 
 ## [2.1.0.rc3] - 2024-02-16
 
@@ -101,15 +102,15 @@ No changes.
 - Removed unused `sources`, `entry_point_patterns` and `destination` settings. (Tim Riley)
 - Removed `bin/hanami-assets` executable. (Tim Riley)
 
-[2.1.0.rc3]: https://github.com/hanami/assets/compare/v2.1.0.rc2...v2.1.0.rc3
+[2.1.0.rc3]: https://github.com/hanami/hanami-assets/compare/v2.1.0.rc2...v2.1.0.rc3
 
 ## [2.1.0.rc2] - 2023-11-08
 
-[2.1.0.rc2]: https://github.com/hanami/assets/compare/v2.1.0.rc1...v2.1.0.rc2
+[2.1.0.rc2]: https://github.com/hanami/hanami-assets/compare/v2.1.0.rc1...v2.1.0.rc2
 
 ## [2.1.0.rc1] - 2023-11-01
 
-[2.1.0.rc1]: https://github.com/hanami/assets/compare/v2.1.0.beta2...v2.1.0.rc1
+[2.1.0.rc1]: https://github.com/hanami/hanami-assets/compare/v2.1.0.beta2...v2.1.0.rc1
 
 ## [2.1.0.beta2] - 2023-10-04
 
@@ -136,7 +137,7 @@ No changes.
 - Removed `Hanami::Assets::Config#root`, `#public_directory`, `#destination_directory`, and `#manifest` as they will now looked up via conventions. (Luca Guidi)
 - Moved `Hanami::Assets::Precompiler` and `Watcher` to `hanami-cli`. (Luca Guidi)
 
-[2.1.0.beta2]: https://github.com/hanami/assets/compare/v1.3.5...v2.1.0.beta2
+[2.1.0.beta2]: https://github.com/hanami/hanami-assets/compare/v1.3.5...v2.1.0.beta2
 
 ## [1.3.5] - 2021-01-14
 
@@ -145,7 +146,7 @@ No changes.
 - Official support for Ruby: MRI 3.0. (Luca Guidi)
 - Official support for Ruby: MRI 2.7. (Luca Guidi)
 
-[1.3.5]: https://github.com/hanami/assets/compare/v1.3.4...v1.3.5
+[1.3.5]: https://github.com/hanami/hanami-assets/compare/v1.3.4...v1.3.5
 
 ## [1.3.4] - 2019-10-11
 
@@ -153,7 +154,7 @@ No changes.
 
 - Precompile assets using binary mode to ensure compatibility with Windows. (unleashy)
 
-[1.3.4]: https://github.com/hanami/assets/compare/v1.3.3...v1.3.4
+[1.3.4]: https://github.com/hanami/hanami-assets/compare/v1.3.3...v1.3.4
 
 ## [1.3.3] - 2019-09-13
 
@@ -162,7 +163,7 @@ No changes.
 - Lazily load `sassc` only when required. (Landon Grindheim)
 - Ensure assets precompilation to not crash when SASS stylesheet doesn't have dependencies. (Landon Grindheim)
 
-[1.3.3]: https://github.com/hanami/assets/compare/v1.3.2...v1.3.3
+[1.3.3]: https://github.com/hanami/hanami-assets/compare/v1.3.2...v1.3.3
 
 ## [1.3.2] - 2019-08-02
 
@@ -170,7 +171,7 @@ No changes.
 
 - Added support for `sassc` gem, because `sass` is no longer maintained. (Landon Grindheim & Sean Collins)
 
-[1.3.2]: https://github.com/hanami/assets/compare/v1.3.1...v1.3.2
+[1.3.2]: https://github.com/hanami/hanami-assets/compare/v1.3.1...v1.3.2
 
 ## [1.3.1] - 2019-01-18
 
@@ -183,11 +184,11 @@ No changes.
 
 - Make optional nested assets feature to maintain backward compatibility with `1.2.x`. (Luca Guidi)
 
-[1.3.1]: https://github.com/hanami/assets/compare/v1.3.0...v1.3.1
+[1.3.1]: https://github.com/hanami/hanami-assets/compare/v1.3.0...v1.3.1
 
 ## [1.3.0] - 2018-10-24
 
-[1.3.0]: https://github.com/hanami/assets/compare/v1.3.0.beta1...v1.3.0
+[1.3.0]: https://github.com/hanami/hanami-assets/compare/v1.3.0.beta1...v1.3.0
 
 ## [1.3.0.beta1] - 2018-08-08
 
@@ -196,23 +197,23 @@ No changes.
 - Preserve directory structure of assets at the precompile time. (Paweł Świątkowski)
 - Official support for JRuby 9.2.0.0. (Luca Guidi)
 
-[1.3.0.beta1]: https://github.com/hanami/assets/compare/v1.2.0...v1.3.0.beta1
+[1.3.0.beta1]: https://github.com/hanami/hanami-assets/compare/v1.2.0...v1.3.0.beta1
 
 ## [1.2.0] - 2018-04-11
 
-[1.2.0]: https://github.com/hanami/assets/compare/v1.2.0.rc2...v1.2.0
+[1.2.0]: https://github.com/hanami/hanami-assets/compare/v1.2.0.rc2...v1.2.0
 
 ## [1.2.0.rc2] - 2018-04-06
 
-[1.2.0.rc2]: https://github.com/hanami/assets/compare/v1.2.0.rc1...v1.2.0.rc2
+[1.2.0.rc2]: https://github.com/hanami/hanami-assets/compare/v1.2.0.rc1...v1.2.0.rc2
 
 ## [1.2.0.rc1] - 2018-03-30
 
-[1.2.0.rc1]: https://github.com/hanami/assets/compare/v1.2.0.beta2...v1.2.0.rc1
+[1.2.0.rc1]: https://github.com/hanami/hanami-assets/compare/v1.2.0.beta2...v1.2.0.rc1
 
 ## [1.2.0.beta2] - 2018-03-23
 
-[1.2.0.beta2]: https://github.com/hanami/assets/compare/v1.2.0.beta1...v1.2.0.beta2
+[1.2.0.beta2]: https://github.com/hanami/hanami-assets/compare/v1.2.0.beta1...v1.2.0.beta2
 
 ## [1.2.0.beta1] - 2018-02-28
 
@@ -222,7 +223,7 @@ No changes.
 - Send automatically javascripts and stylesheets via Push Promise / Early Hints. (Luca Guidi)
 - Add the ability to send audio, video, and generic assets for Push Promise / Early Hints. (Luca Guidi)
 
-[1.2.0.beta1]: https://github.com/hanami/assets/compare/v1.1.1...v1.2.0.beta1
+[1.2.0.beta1]: https://github.com/hanami/hanami-assets/compare/v1.1.1...v1.2.0.beta1
 
 ## [1.1.1] - 2018-02-27
 
@@ -234,7 +235,7 @@ No changes.
 
 - Print `href` and `src` first in output HTML. (Malina Sulca)
 
-[1.1.1]: https://github.com/hanami/assets/compare/v1.1.0...v1.1.1
+[1.1.1]: https://github.com/hanami/hanami-assets/compare/v1.1.0...v1.1.1
 
 ## [1.1.0] - 2017-10-25
 
@@ -242,35 +243,35 @@ No changes.
 
 - Don't let `#javascript` and `#stylesheet` helpers to append file extension if the URL contains a query string. (Luca Guidi)
 
-[1.1.0]: https://github.com/hanami/assets/compare/v1.1.0.rc1...v1.1.0
+[1.1.0]: https://github.com/hanami/hanami-assets/compare/v1.1.0.rc1...v1.1.0
 
 ## [1.1.0.rc1] - 2017-10-16
 
-[1.1.0.rc1]: https://github.com/hanami/assets/compare/v1.1.0.beta3...v1.1.0.rc1
+[1.1.0.rc1]: https://github.com/hanami/hanami-assets/compare/v1.1.0.beta3...v1.1.0.rc1
 
 ## [1.1.0.beta3] - 2017-10-04
 
-[1.1.0.beta3]: https://github.com/hanami/assets/compare/v1.1.0.beta2...v1.1.0.beta3
+[1.1.0.beta3]: https://github.com/hanami/hanami-assets/compare/v1.1.0.beta2...v1.1.0.beta3
 
 ## [1.1.0.beta2] - 2017-10-03
 
-[1.1.0.beta2]: https://github.com/hanami/assets/compare/v1.1.0.beta1...v1.1.0.beta2
+[1.1.0.beta2]: https://github.com/hanami/hanami-assets/compare/v1.1.0.beta1...v1.1.0.beta2
 
 ## [1.1.0.beta1] - 2017-08-11
 
-[1.1.0.beta1]: https://github.com/hanami/assets/compare/v1.0.0...v1.1.0.beta1
+[1.1.0.beta1]: https://github.com/hanami/hanami-assets/compare/v1.0.0...v1.1.0.beta1
 
 ## [1.0.0] - 2017-04-06
 
-[1.0.0]: https://github.com/hanami/assets/compare/v1.0.0.rc1...v1.0.0
+[1.0.0]: https://github.com/hanami/hanami-assets/compare/v1.0.0.rc1...v1.0.0
 
 ## [1.0.0.rc1] - 2017-03-31
 
-[1.0.0.rc1]: https://github.com/hanami/assets/compare/v1.0.0.beta2...v1.0.0.rc1
+[1.0.0.rc1]: https://github.com/hanami/hanami-assets/compare/v1.0.0.beta2...v1.0.0.rc1
 
 ## [1.0.0.beta2] - 2017-03-17
 
-[1.0.0.beta2]: https://github.com/hanami/assets/compare/v1.0.0.beta1...v1.0.0.beta2
+[1.0.0.beta2]: https://github.com/hanami/hanami-assets/compare/v1.0.0.beta1...v1.0.0.beta2
 
 ## [1.0.0.beta1] - 2017-02-14
 
@@ -278,7 +279,7 @@ No changes.
 
 - Official support for Ruby: MRI 2.4. (Luca Guidi)
 
-[1.0.0.beta1]: https://github.com/hanami/assets/compare/v0.4.0...v1.0.0.beta1
+[1.0.0.beta1]: https://github.com/hanami/hanami-assets/compare/v0.4.0...v1.0.0.beta1
 
 ## [0.4.0] - 2016-11-15
 
@@ -291,7 +292,7 @@ No changes.
 
 - Ensure `NullManifest` to be pretty printable. (Luca Guidi)
 
-[0.4.0]: https://github.com/hanami/assets/compare/v0.3.0...v0.4.0
+[0.4.0]: https://github.com/hanami/hanami-assets/compare/v0.3.0...v0.4.0
 
 ## [0.3.0] - 2016-07-22
 
@@ -311,7 +312,7 @@ No changes.
 - Detect changes for Sass/SCSS dependencies. (Luca Guidi)
 - Preserve static assets under public directory, by removing only assets directory and manifest at the precompile time. (Maxim Dorofienko & Luca Guidi)
 
-[0.3.0]: https://github.com/hanami/assets/compare/v0.2.1...v0.3.0
+[0.3.0]: https://github.com/hanami/hanami-assets/compare/v0.2.1...v0.3.0
 
 ## [0.2.1] - 2016-02-05
 
@@ -324,7 +325,7 @@ No changes.
 - Fix recursive Sass imports. (Luca Guidi)
 - Ensure to truncate assets in public before to precompile/copy them. (Luca Guidi)
 
-[0.2.1]: https://github.com/hanami/assets/compare/v0.2.0...v0.2.1
+[0.2.1]: https://github.com/hanami/hanami-assets/compare/v0.2.0...v0.2.1
 
 ## [0.2.0] - 2016-01-22
 
@@ -332,7 +333,7 @@ No changes.
 
 - Renamed the project. (Luca Guidi)
 
-[0.2.0]: https://github.com/hanami/assets/compare/v0.1.0...v0.2.0
+[0.2.0]: https://github.com/hanami/hanami-assets/compare/v0.1.0...v0.2.0
 
 ## 0.1.0 - 2016-01-12
 
