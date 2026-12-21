@@ -6,8 +6,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
-Version bump to match Hanami 3.1. No functional changes.
-
 ### Added
 
 ### Changed
@@ -20,7 +18,13 @@ Version bump to match Hanami 3.1. No functional changes.
 
 ### Security
 
-[Unreleased]: https://github.com/hanami/hanami-assets/compare/v3.0.0...main
+[Unreleased]: https://github.com/hanami/hanami-assets/compare/v3.1.0...main
+
+## [3.1.0] - 2026-12-21
+
+Version bump to match Hanami 3.1. No functional changes.
+
+[3.1.0]: https://github.com/hanami/hanami-assets/compare/v3.0.0...v3.1.0
 
 ## [3.1.0.rc1] - 2026-11-27
 
